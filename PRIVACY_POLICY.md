@@ -53,7 +53,7 @@ If this privacy policy is updated, the changes will be reflected on this page wi
 
 ## Contact
 
-If you have questions about this privacy policy, you can reach out by opening an issue on the [Notely GitHub repository](https://github.com/YOUR_USERNAME/notely).
+If you have questions about this privacy policy, you can reach out by opening an issue on the [Notely GitHub repository](https://github.com/exta2619/-notely).
 
 ## Summary
 
